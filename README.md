@@ -5,21 +5,23 @@
 <br>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Java-21+-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java 21+">
-  <img src="https://img.shields.io/badge/Spring%20Boot-Backend-6DB33F?style=flat-square&logo=spring-boot&logoColor=white" alt="Spring Boot">
-  <img src="https://img.shields.io/badge/Python-3.11+-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python 3.11+">
-  <img src="https://img.shields.io/badge/Power%20BI-Analytics-F2C811?style=flat-square&logo=power-bi&logoColor=black" alt="Power BI">
-  <img src="https://img.shields.io/badge/Azure-Cloud-0089D6?style=flat-square&logo=microsoft-azure&logoColor=white" alt="Microsoft Azure">
-  <img src="https://img.shields.io/badge/License-MIT-yellow?style=flat-square" alt="Licença MIT">
+  <img src="https://img.shields.io/badge/Java-21+-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java 21+">
+  <img src="https://img.shields.io/badge/Spring%20Boot-Backend-6DB33F?style=for-the-badge&logo=spring-boot&logoColor=white" alt="Spring Boot">
+  <img src="https://img.shields.io/badge/Python-3.11+-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python 3.11+">
+  <img src="https://img.shields.io/badge/Power%20BI-Analytics-F2C811?style=for-the-badge&logo=power-bi&logoColor=black" alt="Power BI">
+  <img src="https://img.shields.io/badge/Azure-Cloud-0089D6?style=for-the-badge&logo=microsoft-azure&logoColor=white" alt="Microsoft Azure">
+  <img src="https://img.shields.io/badge/License-MIT-2563EB?style=for-the-badge" alt="Licença MIT">
 </p>
 
-</div>
+<p align="center">
+  <a href="./Dossi%C3%AA%20T%C3%A9cnico%20Executivo.pdf">
+    <img src="https://img.shields.io/badge/Dossi%C3%AA%20T%C3%A9cnico%20Executivo-Baixar%20PDF-E5D3B3?style=for-the-badge&labelColor=F5EFE6&logo=adobeacrobatreader&logoColor=1F2937" alt="Dossiê Técnico Executivo — Baixar PDF">
+  </a>
+</p>
 
 ## 📌 SOBRE ESTE REPOSITÓRIO
 
 Este repositório centraliza o ecossistema completo de capacitação técnica, projetos práticos, certificações e portfólio de **Rafael Ornelas Tozato**. O objetivo é fornecer uma visão consolidada, auditável e de alto desempenho para processos seletivos, auditorias de código e validação de competências avançadas em tecnologia.
-
-📄 **Dossiê Consolidado:** Você pode acessar ou baixar o arquivo completo com todo o histórico unificado diretamente na raiz do repositório: [`Dossiê Técnico Executivo.pdf`](./Dossiê%20Técnico%20Executivo.pdf).
 
 ## 🛠️ ÁREAS DE ESPECIALIZAÇÃO E CERTIFICAÇÕES
 
@@ -71,3 +73,4 @@ Este repositório centraliza o ecossistema completo de capacitação técnica, p
 
 📬 **CONTACT**
 * **E-mail:**<br>ornelas.tozato@gmail.com
+  
