@@ -69,20 +69,27 @@ Este repositório centraliza o ecossistema completo de capacitação técnica, p
 ### 5. Automação de Processos e Workflows (N8N e Python)
 * **Automação de Processos com N8N e Python** (25h) — *Santander / DIO* | 💻 [Repositório](https://github.com/Rafael-TOZATO/n8n-cobrancas-inteligentes.git)
 
-## 📂 REPOSITÓRIOS DESTAQUE DO ECOSSISTEMA
-
-* [tozato-ai-core.vercel.app](https://tozato-ai-core.vercel.app) 
-* [h-folio-I0.vercel.app](https://h-folio-I0.vercel.app)
-
 ## 📬 CONTATOS E PERFIS
 
-🐙 **CÓDIGOS E REPOSITÓRIOS**
-* GitHub: [github.com/Rafael-TOZATO](https://github.com/Rafael-TOZATO)
+💻 **PROJECTS & PORTFOLIOS**
+* **App Ecosystem / Dev Hub:**<br>https://tozato-ai-core.vercel.app
+* **H-Folio Professional:**<br>https://h-folio-I0.vercel.app
 
-✍️ **ARTIGOS E PUBLICAÇÕES**
-* Medium: [medium.com/@ornelas.tozato](https://medium.com/@ornelas.tozato)
-* Comunidade DEV: [dev.to/rafaeltozato](https://dev.to/rafaeltozato)
+🧩 **AGENSI.IO**
+* **Creator:**<br>https://www.agensi.io/creators/rafael-ornelas-tozato
 
-💼 **CONTATO**
-* LinkedIn: [linkedin.com/in/rafaeltozato81](https://www.linkedin.com/in/rafaeltozato81)
-* E-mail: ornelas.tozato@gmail.com
+🐙 **CODES & REPOSITORIES**
+* **GitHub:**<br>https://github.com/Rafael-TOZATO
+
+✍️ **ARTICLES & PUBLICATIONS**
+* **Medium:**<br>https://medium.com/@ornelas.tozato
+* **DEV Community:**<br>https://dev.to/rafaeltozato
+
+🪟 **MICROSOFT LEARN**
+* **Perfil:**<br>https://learn.microsoft.com/pt-br/users/rafaelornelastozato-2209
+
+💼 **LINKEDIN**
+* **Perfil Profissional:**<br>https://www.linkedin.com/in/rafaeltozato81
+
+📬 **CONTACT**
+* **E-mail:**<br>ornelas.tozato@gmail.com
