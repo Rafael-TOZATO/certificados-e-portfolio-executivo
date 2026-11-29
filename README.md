@@ -1,39 +1,17 @@
 <div align="center">
-  <img src="banner-executivo.svg" width="100%" alt="Banner Executivo Rafael Ornelas Tozato">
+  <img src="./Dossi%C3%AA%20T%C3%A9cnico%20Executivo%20em%20Movimento.gif" width="100%" alt="Dossiê Técnico Executivo em Movimento">
 </div>
 
 <br>
 
-<!-- CATEGORIA 1: ARQUITETURA BACKEND E MENSAGERIA -->
 <p align="center">
-  <img src="https://img.shields.io/badge/Java_21+-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java 21">
-  <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=spring-boot&logoColor=white" alt="Spring Boot">
-  <img src="https://img.shields.io/badge/Spring_Security-6DB33F?style=for-the-badge&logo=springsecurity&logoColor=white" alt="Spring Security">
-  <img src="https://img.shields.io/badge/Apache_Kafka-231F20?style=for-the-badge&logo=apache-kafka&logoColor=white" alt="Apache Kafka">
+  <img src="https://img.shields.io/badge/Java-21+-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java 21+">
+  <img src="https://img.shields.io/badge/Spring%20Boot-Backend-6DB33F?style=flat-square&logo=spring-boot&logoColor=white" alt="Spring Boot">
+  <img src="https://img.shields.io/badge/Python-3.11+-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python 3.11+">
+  <img src="https://img.shields.io/badge/Power%20BI-Analytics-F2C811?style=flat-square&logo=power-bi&logoColor=black" alt="Power BI">
+  <img src="https://img.shields.io/badge/Azure-Cloud-0089D6?style=flat-square&logo=microsoft-azure&logoColor=white" alt="Microsoft Azure">
+  <img src="https://img.shields.io/badge/License-MIT-yellow?style=flat-square" alt="Licença MIT">
 </p>
-
-<!-- CATEGORIA 2: DADOS, IA E AUTOMAÇÃO -->
-<p align="center">
-  <img src="https://img.shields.io/badge/Python_3.11+-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
-  <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=power-bi&logoColor=black" alt="Power BI">
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL">
-  <img src="https://img.shields.io/badge/ChromaDB_Vector-000000?style=for-the-badge&logo=databricks&logoColor=white" alt="ChromaDB">
-</p>
-
-<!-- CATEGORIA 3: CLOUD, FERRAMENTAS E DEVOPS -->
-<p align="center">
-  <img src="https://img.shields.io/badge/Microsoft_Azure-0089D6?style=for-the-badge&logo=microsoft-azure&logoColor=white" alt="Microsoft Azure">
-  <img src="https://img.shields.io/badge/n8n_Automation-FF6584?style=for-the-badge&logo=n8n&logoColor=white" alt="n8n">
-  <img src="https://img.shields.io/badge/GitHub_Copilot-000000?style=for-the-badge&logo=githubcopilot&logoColor=white" alt="GitHub Copilot">
-</p>
-
-### 🛡️ AUDITORIA, SEGURANÇA E QUALIDADE DE CÓDIGO
-
-![Clean Code](https://img.shields.io/badge/Clean_Code-Enforced-success?style=for-the-badge&logo=clean-code)
-![SOLID Principles](https://img.shields.io/badge/SOLID_Principles-Verified-blue?style=for-the-badge)
-![Security Audit](https://img.shields.io/badge/Security-Audited-brightgreen?style=for-the-badge&logo=shield)
-![Design Patterns](https://img.shields.io/badge/Design_Patterns-GoF_%26_Spring-orange?style=for-the-badge)
-![License](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)
 
 </div>
 
